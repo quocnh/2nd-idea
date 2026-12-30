@@ -1,0 +1,1930 @@
+{
+  "summary": {
+    "n": 40,
+    "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "K": 5,
+    "sweeps": 1,
+    "beam_width": 4,
+    "mean_T": 48.15,
+    "parse_rate": {
+      "greedy": 0.775,
+      "repair": 0.775,
+      "beam": 0.725
+    },
+    "schema_valid_rate": {
+      "greedy": 0.775,
+      "repair": 0.775,
+      "beam": 0.725
+    },
+    "exact_rate": {
+      "greedy": 0.65,
+      "repair": 0.7,
+      "beam": 0.675
+    },
+    "mean_fields_correct_of_5": {
+      "greedy": 3.75,
+      "repair": 3.8,
+      "beam": 3.575
+    },
+    "mean_dlogp_repair_minus_greedy": 0.0499847412109375,
+    "mean_dlogp_beam_minus_greedy": 0.158343505859375,
+    "repair_beats_beam_logp": 0,
+    "total_flips": 5,
+    "flips_structural": 0,
+    "flips_content": 5,
+    "records_with_flips": 4,
+    "repair_fix_schema": 0,
+    "repair_break_schema": 0,
+    "repair_fix_exact": 2,
+    "repair_break_exact": 0,
+    "beam_fix_schema": 0,
+    "beam_break_schema": 2,
+    "mean_sec": {
+      "greedy_incl_prompt": 2.7497499999999997,
+      "beam": 4.23175,
+      "repair": 15.72475
+    },
+    "mean_fwd_rows": {
+      "greedy": 48.15,
+      "beam": 189.6,
+      "repair": 243.75
+    },
+    "total_seconds": 908.5
+  },
+  "rows": [
+    {
+      "record": "Joined July 24, 2024; plan: Basic Monthly; seats: twenty; balance: $3,715.33; active: yes",
+      "expected": {
+        "joined": "2024-07-24",
+        "plan": "basic_monthly",
+        "seats": 20,
+        "balance": 3715.33,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2024-07-24\", \"plan\": \"basic_monthly\", \"seats\": 20, \"balance\": 3715.33, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-07-24\", \"plan\": \"basic_monthly\", \"seats\": 20, \"balance\": 3715.33, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-07-24\", \"plan\": \"basic_monthly\", \"seats\": 20, \"balance\": 3715.33, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.966552734375,
+      "beam_logp": -1.966552734375,
+      "repair_logp": -1.966552734375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.76,
+        "beam": 4.26,
+        "repair": 16.85
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined October 14, 2024; plan: Basic Monthly; seats: three; balance: $8,747.16; active: yes",
+      "expected": {
+        "joined": "2024-10-14",
+        "plan": "basic_monthly",
+        "seats": 3,
+        "balance": 8747.16,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2024-10-14\", \"plan\": \"basic_monthly\", \"seats\": 3, \"balance\": 8747.16, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-10-14\", \"plan\": \"basic_monthly\", \"seats\": 3, \"balance\": 8747.16, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-10-14\", \"plan\": \"basic_monthly\", \"seats\": 3, \"balance\": 8747.16, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.98968505859375,
+      "beam_logp": -1.98968505859375,
+      "repair_logp": -1.98968505859375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.65,
+        "beam": 4.17,
+        "repair": 14.81
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined November 6, 2026; plan: Team Monthly; seats: four; balance: $3,580.91; active: no",
+      "expected": {
+        "joined": "2026-11-06",
+        "plan": "team_monthly",
+        "seats": 4,
+        "balance": 3580.91,
+        "active": false
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2026-11-06\", \"plan\": \"team_monthly\", \"seats\": 4, \"balance\": 3580.91, \"active\": false}",
+      "beam_text": " {\"joined\": \"2026-11-06\", \"plan\": \"team_monthly\", \"seats\": 4, \"balance\": 3580.91, \"active\": false}",
+      "repair_text": " {\"joined\": \"2026-11-06\", \"plan\": \"team_monthly\", \"seats\": 4, \"balance\": 3580.91, \"active\": false}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.859375,
+      "beam_logp": -1.859375,
+      "repair_logp": -1.859375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.68,
+        "beam": 4.33,
+        "repair": 14.46
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined February 17, 2026; plan: Basic Yearly; seats: eleven; balance: $5,063.65; active: yes",
+      "expected": {
+        "joined": "2026-02-17",
+        "plan": "basic_yearly",
+        "seats": 11,
+        "balance": 5063.65,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2026-02-17\", \"plan\": \"basic_yearly\", \"seats\": 11, \"balance\": 5063.65, \"active\": true}",
+      "beam_text": " {\"joined\": \"2026-02-17\", \"plan\": \"basic_yearly\", \"seats\": 11, \"balance\": 5063.65, \"active\": true}",
+      "repair_text": " {\"joined\": \"2026-02-17\", \"plan\": \"basic_yearly\", \"seats\": 11, \"balance\": 5063.65, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -2.011810302734375,
+      "beam_logp": -2.011810302734375,
+      "repair_logp": -2.011810302734375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.8,
+        "beam": 4.05,
+        "repair": 16.07
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined December 3, 2024; plan: Basic Monthly; seats: seven; balance: $284.01; active: yes",
+      "expected": {
+        "joined": "2024-12-03",
+        "plan": "basic_monthly",
+        "seats": 7,
+        "balance": 284.01,
+        "active": true
+      },
+      "T": 46,
+      "greedy_text": " {\"joined\": \"2024-12-03\", \"plan\": \"basic_monthly\", \"seats\": seven, \"balance\": $284.01, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-12-03\", \"plan\": \"basic_monthly\", \"seats\": seven, \"balance\": $284.01, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-12-03\", \"plan\": \"basic_monthly\", \"seats\": seven, \"balance\": $284.01, \"active\": true}",
+      "greedy": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "beam": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "repair": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "greedy_logp": -1.205291748046875,
+      "beam_logp": -1.205291748046875,
+      "repair_logp": -1.205291748046875,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.48,
+        "beam": 3.92,
+        "repair": 15.28
+      },
+      "fwd_rows": {
+        "greedy": 46,
+        "beam": 181,
+        "repair": 233
+      }
+    },
+    {
+      "record": "Joined September 23, 2026; plan: Basic Yearly; seats: two; balance: $116.39; active: no",
+      "expected": {
+        "joined": "2026-09-23",
+        "plan": "basic_yearly",
+        "seats": 2,
+        "balance": 116.39,
+        "active": false
+      },
+      "T": 47,
+      "greedy_text": " {\"joined\": \"2026-09-23\", \"plan\": \"basic_yearly\", \"seats\": 2, \"balance\": 116.39, \"active\": false}",
+      "beam_text": " {\"joined\": \"2026-09-23\", \"plan\": \"basic_yearly\", \"seats\": 2, \"balance\": 116.39, \"active\": false}",
+      "repair_text": " {\"joined\": \"2026-09-23\", \"plan\": \"basic_yearly\", \"seats\": 2, \"balance\": 116.39, \"active\": false}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.7373046875,
+      "beam_logp": -1.7373046875,
+      "repair_logp": -1.7373046875,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.84,
+        "beam": 4.09,
+        "repair": 15.0
+      },
+      "fwd_rows": {
+        "greedy": 47,
+        "beam": 185,
+        "repair": 238
+      }
+    },
+    {
+      "record": "Joined March 25, 2026; plan: Pro Yearly; seats: six; balance: $1,039.92; active: yes",
+      "expected": {
+        "joined": "2026-03-25",
+        "plan": "pro_yearly",
+        "seats": 6,
+        "balance": 1039.92,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2026-02-25\", \"plan\": \"pro_yearly\", \"seats\": 6, \"balance\": 1039.92, \"active\": true}",
+      "beam_text": " {\"joined\": \"2026-02-25\", \"plan\": \"pro_yearly\", \"seats\": 6, \"balance\": 1039.92, \"active\": true}",
+      "repair_text": " {\"joined\": \"2026-02-25\", \"plan\": \"pro_yearly\", \"seats\": 6, \"balance\": 1039.92, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": false,
+        "fields": 4
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": false,
+        "fields": 4
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": false,
+        "fields": 4
+      },
+      "greedy_logp": -1.905120849609375,
+      "beam_logp": -1.905120849609375,
+      "repair_logp": -1.905120849609375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.77,
+        "beam": 4.32,
+        "repair": 14.81
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined November 19, 2024; plan: Team Yearly; seats: eight; balance: $2,364.35; active: yes",
+      "expected": {
+        "joined": "2024-11-19",
+        "plan": "team_yearly",
+        "seats": 8,
+        "balance": 2364.35,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2024-11-19\", \"plan\": \"team_yearly\", \"seats\": 8, \"balance\": 2364.35, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-11-19\", \"plan\": \"team_yearly\", \"seats\": 8, \"balance\": 2364.35, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-11-19\", \"plan\": \"team_yearly\", \"seats\": 8, \"balance\": 2364.35, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -2.458526611328125,
+      "beam_logp": -2.458526611328125,
+      "repair_logp": -2.458526611328125,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.77,
+        "beam": 4.12,
+        "repair": 15.56
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined December 27, 2025; plan: Pro Monthly; seats: five; balance: $1,241.91; active: yes",
+      "expected": {
+        "joined": "2025-12-27",
+        "plan": "pro_monthly",
+        "seats": 5,
+        "balance": 1241.91,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2025-12-27\", \"plan\": \"pro_monthly\", \"seats\": 5, \"balance\": 1241.91, \"active\": true}",
+      "beam_text": " {\"joined\": \"2025-12-27\", \"plan\": \"pro_monthly\", \"seats\": 5, \"balance\": 1241.91, \"active\": true}",
+      "repair_text": " {\"joined\": \"2025-12-27\", \"plan\": \"pro_monthly\", \"seats\": 5, \"balance\": 1241.91, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.60284423828125,
+      "beam_logp": -1.60284423828125,
+      "repair_logp": -1.60284423828125,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.93,
+        "beam": 3.98,
+        "repair": 14.54
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined December 26, 2026; plan: Team Yearly; seats: four; balance: $2,614.19; active: yes",
+      "expected": {
+        "joined": "2026-12-26",
+        "plan": "team_yearly",
+        "seats": 4,
+        "balance": 2614.19,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2026-12-26\", \"plan\": \"team_yearly\", \"seats\": 4, \"balance\": 2614.19, \"active\": true}",
+      "beam_text": " {\"joined\": \"2026-12-26\", \"plan\": \"team_yearly\", \"seats\": 4, \"balance\": 2614.19, \"active\": true}",
+      "repair_text": " {\"joined\": \"2026-12-26\", \"plan\": \"team_yearly\", \"seats\": 4, \"balance\": 2614.19, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.91021728515625,
+      "beam_logp": -1.91021728515625,
+      "repair_logp": -1.91021728515625,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.62,
+        "beam": 4.02,
+        "repair": 14.73
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined March 2, 2024; plan: Basic Monthly; seats: twenty; balance: $8,329.61; active: yes",
+      "expected": {
+        "joined": "2024-03-02",
+        "plan": "basic_monthly",
+        "seats": 20,
+        "balance": 8329.61,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2024-02-22\", \"plan\": \"basic_monthly\", \"seats\": twenty, \"balance\": $8,329.61, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-02-02\", \"plan\": \"basic_monthly\", \"seats\": twenty, \"balance\": $8,329.61, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-02-02\", \"plan\": \"basic_monthly\", \"seats\": twenty, \"balance\": $8,329.61, \"active\": true}",
+      "greedy": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "beam": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "repair": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "greedy_logp": -3.675201416015625,
+      "beam_logp": -3.623626708984375,
+      "repair_logp": -3.623626708984375,
+      "flips": [
+        {
+          "pos": 12,
+          "from": "2",
+          "to": "0",
+          "dlogp_suffix": 0.05157470703125
+        }
+      ],
+      "sec": {
+        "greedy_incl_prompt": 2.64,
+        "beam": 4.64,
+        "repair": 15.95
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined April 12, 2026; plan: Basic Monthly; seats: four; balance: $3,890.44; active: yes",
+      "expected": {
+        "joined": "2026-04-12",
+        "plan": "basic_monthly",
+        "seats": 4,
+        "balance": 3890.44,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2026-04-12\", \"plan\": \"basic_monthly\", \"seats\": 4, \"balance\": $3,890.44, \"active\": true}",
+      "beam_text": " {\"joined\": \"2026-04-12\", \"plan\": \"basic_monthly\", \"seats\": 4, \"balance\": $3,890.44, \"active\": true}",
+      "repair_text": " {\"joined\": \"2026-04-12\", \"plan\": \"basic_monthly\", \"seats\": 4, \"balance\": $3,890.44, \"active\": true}",
+      "greedy": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "beam": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "repair": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "greedy_logp": -1.5118408203125,
+      "beam_logp": -1.5118408203125,
+      "repair_logp": -1.5118408203125,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.73,
+        "beam": 4.39,
+        "repair": 15.35
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined January 23, 2025; plan: Pro Monthly; seats: eight; balance: $9,945.32; active: no",
+      "expected": {
+        "joined": "2025-01-23",
+        "plan": "pro_monthly",
+        "seats": 8,
+        "balance": 9945.32,
+        "active": false
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2025-01-23\", \"plan\": \"pro_monthly\", \"seats\": 8, \"balance\": 9945.32, \"active\": false}",
+      "beam_text": " {\"joined\": \"2025-01-23\", \"plan\": \"pro_monthly\", \"seats\": 8, \"balance\": 9945.32, \"active\": false}",
+      "repair_text": " {\"joined\": \"2025-01-23\", \"plan\": \"pro_monthly\", \"seats\": 8, \"balance\": 9945.32, \"active\": false}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -2.2354736328125,
+      "beam_logp": -2.2354736328125,
+      "repair_logp": -2.2354736328125,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.67,
+        "beam": 4.01,
+        "repair": 15.28
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined January 25, 2026; plan: Basic Monthly; seats: five; balance: $6,802.45; active: no",
+      "expected": {
+        "joined": "2026-01-25",
+        "plan": "basic_monthly",
+        "seats": 5,
+        "balance": 6802.45,
+        "active": false
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2026-01-25\", \"plan\": \"basic_monthly\", \"seats\": 5, \"balance\": 6802.45, \"active\": false}",
+      "beam_text": " {\"joined\": \"2026-01-25\", \"plan\": \"basic_monthly\", \"seats\": 5, \"balance\": 6802.45, \"active\": false}",
+      "repair_text": " {\"joined\": \"2026-01-25\", \"plan\": \"basic_monthly\", \"seats\": 5, \"balance\": 6802.45, \"active\": false}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -2.02490234375,
+      "beam_logp": -2.02490234375,
+      "repair_logp": -2.02490234375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.68,
+        "beam": 4.3,
+        "repair": 15.11
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined August 20, 2024; plan: Pro Monthly; seats: twelve; balance: $4,942.83; active: no",
+      "expected": {
+        "joined": "2024-08-20",
+        "plan": "pro_monthly",
+        "seats": 12,
+        "balance": 4942.83,
+        "active": false
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2024-08-22\", \"plan\": \"pro_monthly\", \"seats\": 12, \"balance\": 4942.83, \"active\": false}",
+      "beam_text": " {\"joined\": \"2024-08-22\", \"plan\": \"pro_monthly\", \"seats\": 12, \"balance\": 4942.83, \"active\": false}",
+      "repair_text": " {\"joined\": \"2024-08-22\", \"plan\": \"pro_monthly\", \"seats\": 12, \"balance\": 4942.83, \"active\": false}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": false,
+        "fields": 4
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": false,
+        "fields": 4
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": false,
+        "fields": 4
+      },
+      "greedy_logp": -1.87249755859375,
+      "beam_logp": -1.87249755859375,
+      "repair_logp": -1.87249755859375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.73,
+        "beam": 4.2,
+        "repair": 15.62
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined July 18, 2024; plan: Basic Monthly; seats: eighteen; balance: $6,644.66; active: yes",
+      "expected": {
+        "joined": "2024-07-18",
+        "plan": "basic_monthly",
+        "seats": 18,
+        "balance": 6644.66,
+        "active": true
+      },
+      "T": 43,
+      "greedy_text": " {\"joined\": \"2024-07-18\", \"plan\": \"basic_monthly\", \"seats\": 18, \"balance\": $6, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-07-18\", \"plan\": \"basic_monthly\", \"seats\": 18, \"balance\": $6, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-07-18\", \"plan\": \"basic_monthly\", \"seats\": 18, \"balance\": $6, \"active\": true}",
+      "greedy": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "beam": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "repair": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "greedy_logp": -2.29327392578125,
+      "beam_logp": -2.29327392578125,
+      "repair_logp": -2.29327392578125,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.48,
+        "beam": 3.51,
+        "repair": 12.7
+      },
+      "fwd_rows": {
+        "greedy": 43,
+        "beam": 169,
+        "repair": 218
+      }
+    },
+    {
+      "record": "Joined March 3, 2025; plan: Pro Yearly; seats: seven; balance: $2,344.66; active: yes",
+      "expected": {
+        "joined": "2025-03-03",
+        "plan": "pro_yearly",
+        "seats": 7,
+        "balance": 2344.66,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2025-03-03\", \"plan\": \"pro_yearly\", \"seats\": seven, \"balance\": $2,344.66, \"active\": true}",
+      "beam_text": " {\"joined\": \"2025-03-03\", \"plan\": \"pro_yearly\", \"seats\": seven, \"balance\": $2,344.66, \"active\": true}",
+      "repair_text": " {\"joined\": \"2025-03-03\", \"plan\": \"pro_yearly\", \"seats\": seven, \"balance\": $2,344.66, \"active\": true}",
+      "greedy": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "beam": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "repair": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "greedy_logp": -2.241424560546875,
+      "beam_logp": -2.241424560546875,
+      "repair_logp": -2.241424560546875,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.55,
+        "beam": 4.0,
+        "repair": 14.85
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined May 5, 2026; plan: Pro Monthly; seats: ten; balance: $6,971.72; active: yes",
+      "expected": {
+        "joined": "2026-05-05",
+        "plan": "pro_monthly",
+        "seats": 10,
+        "balance": 6971.72,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2026-05-05\", \"plan\": \"pro_monthly\", \"seats\": 10, \"balance\": 6971.72, \"active\": true}",
+      "beam_text": " {\"joined\": \"2026-05-05\", \"plan\": \"pro_monthly\", \"seats\": 10, \"balance\": 6971.72, \"active\": true}",
+      "repair_text": " {\"joined\": \"2026-05-05\", \"plan\": \"pro_monthly\", \"seats\": 10, \"balance\": 6971.72, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -0.709716796875,
+      "beam_logp": -0.709716796875,
+      "repair_logp": -0.709716796875,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.87,
+        "beam": 4.45,
+        "repair": 24.66
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined November 16, 2024; plan: Team Monthly; seats: eighteen; balance: $8,512.73; active: yes",
+      "expected": {
+        "joined": "2024-11-16",
+        "plan": "team_monthly",
+        "seats": 18,
+        "balance": 8512.73,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"16-11-2024\", \"plan\": \"team_monthly\", \"seats\": 18, \"balance\": 8512.73, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-11-16\", \"plan\": \"team_monthly\", \"seats\": 18, \"balance\": 8512.73, \"active\": true}",
+      "repair_text": " {\"joined\": \"16-11-2024\", \"plan\": \"team_monthly\", \"seats\": 18, \"balance\": 8512.73, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": false,
+        "fields": 4
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": false,
+        "fields": 4
+      },
+      "greedy_logp": -2.804412841796875,
+      "beam_logp": -2.274139404296875,
+      "repair_logp": -2.804412841796875,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 3.85,
+        "beam": 4.19,
+        "repair": 15.45
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined July 3, 2025; plan: Basic Yearly; seats: four; balance: $2,470.27; active: no",
+      "expected": {
+        "joined": "2025-07-03",
+        "plan": "basic_yearly",
+        "seats": 4,
+        "balance": 2470.27,
+        "active": false
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2025-07-03\", \"plan\": \"basic_yearly\", \"seats\": 4, \"balance\": $2,470.27, \"active\": false}",
+      "beam_text": " {\"joined\": \"2025-07-03\", \"plan\": \"basic_yearly\", \"seats\": 4, \"balance\": $2,470.27, \"active\": false}",
+      "repair_text": " {\"joined\": \"2025-07-03\", \"plan\": \"basic_yearly\", \"seats\": 4, \"balance\": $2,470.27, \"active\": false}",
+      "greedy": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "beam": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "repair": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "greedy_logp": -1.97357177734375,
+      "beam_logp": -1.97357177734375,
+      "repair_logp": -1.97357177734375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.7,
+        "beam": 4.16,
+        "repair": 15.83
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined January 12, 2025; plan: Pro Yearly; seats: eight; balance: $1,819.45; active: yes",
+      "expected": {
+        "joined": "2025-01-12",
+        "plan": "pro_yearly",
+        "seats": 8,
+        "balance": 1819.45,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2025-01-12\", \"plan\": \"pro_yearly\", \"seats\": 8, \"balance\": 1819.45, \"active\": true}",
+      "beam_text": " {\"joined\": \"2025-01-12\", \"plan\": \"pro_yearly\", \"seats\": 8, \"balance\": 1819.45, \"active\": true}",
+      "repair_text": " {\"joined\": \"2025-01-12\", \"plan\": \"pro_yearly\", \"seats\": 8, \"balance\": 1819.45, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.8123779296875,
+      "beam_logp": -1.8123779296875,
+      "repair_logp": -1.8123779296875,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.73,
+        "beam": 4.2,
+        "repair": 15.55
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined September 8, 2025; plan: Team Monthly; seats: fifteen; balance: $4,204.03; active: yes",
+      "expected": {
+        "joined": "2025-09-08",
+        "plan": "team_monthly",
+        "seats": 15,
+        "balance": 4204.03,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2025-09-08\", \"plan\": \"team_monthly\", \"seats\": 15, \"balance\": 4204.03, \"active\": true}",
+      "beam_text": " {\"joined\": \"2025-09-08\", \"plan\": \"team_monthly\", \"seats\": 15, \"balance\": 4204.03, \"active\": true}",
+      "repair_text": " {\"joined\": \"2025-09-08\", \"plan\": \"team_monthly\", \"seats\": 15, \"balance\": 4204.03, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -2.107879638671875,
+      "beam_logp": -2.107879638671875,
+      "repair_logp": -2.107879638671875,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.72,
+        "beam": 4.17,
+        "repair": 15.34
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined November 15, 2026; plan: Pro Yearly; seats: twelve; balance: $6,231.44; active: yes",
+      "expected": {
+        "joined": "2026-11-15",
+        "plan": "pro_yearly",
+        "seats": 12,
+        "balance": 6231.44,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2026-11-15\", \"plan\": \"pro_yearly\", \"seats\": 12, \"balance\": 6231.44, \"active\": true}",
+      "beam_text": " {\"joined\": \"2026-11-15\", \"plan\": \"pro_yearly\", \"seats\": 12, \"balance\": 6231.44, \"active\": true}",
+      "repair_text": " {\"joined\": \"2026-11-15\", \"plan\": \"pro_yearly\", \"seats\": 12, \"balance\": 6231.44, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.679351806640625,
+      "beam_logp": -1.679351806640625,
+      "repair_logp": -1.679351806640625,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.69,
+        "beam": 4.19,
+        "repair": 15.13
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined March 17, 2024; plan: Basic Monthly; seats: eleven; balance: $2,958.14; active: yes",
+      "expected": {
+        "joined": "2024-03-17",
+        "plan": "basic_monthly",
+        "seats": 11,
+        "balance": 2958.14,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2024-03-17\", \"plan\": \"basic_monthly\", \"seats\": 11, \"balance\": 2958.14, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-03-17\", \"plan\": \"basic_monthly\", \"seats\": 11, \"balance\": 2958.14, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-03-17\", \"plan\": \"basic_monthly\", \"seats\": 11, \"balance\": 2958.14, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.998016357421875,
+      "beam_logp": -1.998016357421875,
+      "repair_logp": -1.998016357421875,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.67,
+        "beam": 4.31,
+        "repair": 15.2
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined December 25, 2026; plan: Pro Monthly; seats: six; balance: $7,782.46; active: yes",
+      "expected": {
+        "joined": "2026-12-25",
+        "plan": "pro_monthly",
+        "seats": 6,
+        "balance": 7782.46,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2026-12-02\", \"plan\": \"pro_monthly\", \"seats\": 6, \"balance\": 7782.46, \"active\": true}",
+      "beam_text": " {\"joined\": \"2026-12-25\", \"plan\": \"pro_monthly\", \"seats\": 6, \"balance\": 7782.46, \"active\": true}",
+      "repair_text": " {\"joined\": \"2026-12-25\", \"plan\": \"pro_monthly\", \"seats\": 6, \"balance\": 7782.46, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": false,
+        "fields": 4
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -2.55572509765625,
+      "beam_logp": -1.2896728515625,
+      "repair_logp": -1.2896728515625,
+      "flips": [
+        {
+          "pos": 13,
+          "from": "2",
+          "to": "5",
+          "dlogp_suffix": 0.03741455078125
+        },
+        {
+          "pos": 12,
+          "from": "0",
+          "to": "2",
+          "dlogp_suffix": 1.2354736328125
+        }
+      ],
+      "sec": {
+        "greedy_incl_prompt": 2.66,
+        "beam": 4.21,
+        "repair": 15.2
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined September 18, 2026; plan: Pro Monthly; seats: twelve; balance: $7,599.57; active: yes",
+      "expected": {
+        "joined": "2026-09-18",
+        "plan": "pro_monthly",
+        "seats": 12,
+        "balance": 7599.57,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2026-09-18\", \"plan\": \"pro_monthly\", \"seats\": 12, \"balance\": 7599.57, \"active\": true}",
+      "beam_text": " {\"joined\": \"2026-09-18\", \"plan\": \"pro_monthly\", \"seats\": 12, \"balance\": 7599.57, \"active\": true}",
+      "repair_text": " {\"joined\": \"2026-09-18\", \"plan\": \"pro_monthly\", \"seats\": 12, \"balance\": 7599.57, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -0.684783935546875,
+      "beam_logp": -0.684783935546875,
+      "repair_logp": -0.684783935546875,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 3.05,
+        "beam": 4.27,
+        "repair": 15.66
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined December 21, 2024; plan: Basic Monthly; seats: fifteen; balance: $4,468.24; active: yes",
+      "expected": {
+        "joined": "2024-12-21",
+        "plan": "basic_monthly",
+        "seats": 15,
+        "balance": 4468.24,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2024-12-21\", \"plan\": \"basic_monthly\", \"seats\": 15, \"balance\": 4468.24, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-12-21\", \"plan\": \"basic_monthly\", \"seats\": fifteen, \"balance\": $4,468.24, \"active\": true}\n",
+      "repair_text": " {\"joined\": \"2024-12-21\", \"plan\": \"basic_monthly\", \"seats\": 15, \"balance\": 4468.24, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -2.70721435546875,
+      "beam_logp": -2.600311279296875,
+      "repair_logp": -2.70721435546875,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.76,
+        "beam": 4.1,
+        "repair": 15.27
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined May 15, 2026; plan: Basic Monthly; seats: six; balance: $7,384.61; active: yes",
+      "expected": {
+        "joined": "2026-05-15",
+        "plan": "basic_monthly",
+        "seats": 6,
+        "balance": 7384.61,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2026-05-15\", \"plan\": \"basic_monthly\", \"seats\": 6, \"balance\": 7384.61, \"active\": true}",
+      "beam_text": " {\"joined\": \"2026-05-15\", \"plan\": \"basic_monthly\", \"seats\": 6, \"balance\": 7384.61, \"active\": true}",
+      "repair_text": " {\"joined\": \"2026-05-15\", \"plan\": \"basic_monthly\", \"seats\": 6, \"balance\": 7384.61, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.04486083984375,
+      "beam_logp": -1.04486083984375,
+      "repair_logp": -1.04486083984375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.82,
+        "beam": 4.68,
+        "repair": 15.51
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined May 15, 2024; plan: Pro Yearly; seats: seven; balance: $1,403.76; active: yes",
+      "expected": {
+        "joined": "2024-05-15",
+        "plan": "pro_yearly",
+        "seats": 7,
+        "balance": 1403.76,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2024-05-15\", \"plan\": \"pro_yearly\", \"seats\": seven, \"balance\": $1,403.76, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-05-15\", \"plan\": \"pro_yearly\", \"seats\": seven, \"balance\": $1,403.76, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-05-15\", \"plan\": \"pro_yearly\", \"seats\": seven, \"balance\": $1,403.76, \"active\": true}",
+      "greedy": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "beam": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "repair": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "greedy_logp": -1.841949462890625,
+      "beam_logp": -1.841949462890625,
+      "repair_logp": -1.841949462890625,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.58,
+        "beam": 4.01,
+        "repair": 15.21
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined November 26, 2024; plan: Pro Monthly; seats: three; balance: $6,043.84; active: yes",
+      "expected": {
+        "joined": "2024-11-26",
+        "plan": "pro_monthly",
+        "seats": 3,
+        "balance": 6043.84,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2024-11-26\", \"plan\": \"pro_monthly\", \"seats\": 3, \"balance\": 6043.84, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-11-26\", \"plan\": \"pro_monthly\", \"seats\": 3, \"balance\": 6043.84, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-11-26\", \"plan\": \"pro_monthly\", \"seats\": 3, \"balance\": 6043.84, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.652618408203125,
+      "beam_logp": -1.652618408203125,
+      "repair_logp": -1.652618408203125,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.66,
+        "beam": 4.15,
+        "repair": 15.46
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined July 16, 2024; plan: Basic Monthly; seats: seven; balance: $2,124.90; active: yes",
+      "expected": {
+        "joined": "2024-07-16",
+        "plan": "basic_monthly",
+        "seats": 7,
+        "balance": 2124.9,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2024-07-16\", \"plan\": \"basic_monthly\", \"seats\": seven, \"balance\": $2,900.90, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-07-16\", \"plan\": \"basic_monthly\", \"seats\": seven, \"balance\": $2,124.90, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-07-16\", \"plan\": \"basic_monthly\", \"seats\": seven, \"balance\": $2,900.00, \"active\": true}",
+      "greedy": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "beam": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "repair": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "greedy_logp": -5.673126220703125,
+      "beam_logp": -2.416046142578125,
+      "repair_logp": -5.659332275390625,
+      "flips": [
+        {
+          "pos": 40,
+          "from": "9",
+          "to": "0",
+          "dlogp_suffix": 0.0137939453125
+        }
+      ],
+      "sec": {
+        "greedy_incl_prompt": 2.62,
+        "beam": 4.3,
+        "repair": 15.32
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined June 28, 2025; plan: Pro Monthly; seats: eleven; balance: $3,043.09; active: no",
+      "expected": {
+        "joined": "2025-06-28",
+        "plan": "pro_monthly",
+        "seats": 11,
+        "balance": 3043.09,
+        "active": false
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2025-06-28\", \"plan\": \"pro_monthly\", \"seats\": 11, \"balance\": 3043.09, \"active\": false}",
+      "beam_text": " {\"joined\": \"2025-06-28\", \"plan\": \"pro_monthly\", \"seats\": 11, \"balance\": 3043.09, \"active\": false}",
+      "repair_text": " {\"joined\": \"2025-06-28\", \"plan\": \"pro_monthly\", \"seats\": 11, \"balance\": 3043.09, \"active\": false}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -2.412261962890625,
+      "beam_logp": -2.412261962890625,
+      "repair_logp": -2.412261962890625,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.74,
+        "beam": 4.33,
+        "repair": 21.24
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined January 14, 2024; plan: Pro Yearly; seats: three; balance: $1,471.16; active: yes",
+      "expected": {
+        "joined": "2024-01-14",
+        "plan": "pro_yearly",
+        "seats": 3,
+        "balance": 1471.16,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2024-01-14\", \"plan\": \"pro_yearly\", \"seats\": 3, \"balance\": 1471.16, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-01-14\", \"plan\": \"pro_yearly\", \"seats\": 3, \"balance\": 1471.16, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-01-14\", \"plan\": \"pro_yearly\", \"seats\": 3, \"balance\": 1471.16, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.60400390625,
+      "beam_logp": -1.60400390625,
+      "repair_logp": -1.60400390625,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.68,
+        "beam": 4.25,
+        "repair": 15.7
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined June 14, 2024; plan: Pro Monthly; seats: four; balance: $1,180.87; active: yes",
+      "expected": {
+        "joined": "2024-06-14",
+        "plan": "pro_monthly",
+        "seats": 4,
+        "balance": 1180.87,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2024-06-14\", \"plan\": \"pro_monthly\", \"seats\": 4, \"balance\": 1180.87, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-06-14\", \"plan\": \"pro_monthly\", \"seats\": 4, \"balance\": 1180.87, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-06-14\", \"plan\": \"pro_monthly\", \"seats\": 4, \"balance\": 1180.87, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.362640380859375,
+      "beam_logp": -1.362640380859375,
+      "repair_logp": -1.362640380859375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.81,
+        "beam": 4.17,
+        "repair": 15.9
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined June 13, 2025; plan: Pro Monthly; seats: five; balance: $1,041.08; active: yes",
+      "expected": {
+        "joined": "2025-06-13",
+        "plan": "pro_monthly",
+        "seats": 5,
+        "balance": 1041.08,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2025-06-13\", \"plan\": \"pro_monthly\", \"seats\": 5, \"balance\": 1041.08, \"active\": true}",
+      "beam_text": " {\"joined\": \"2025-06-13\", \"plan\": \"pro_monthly\", \"seats\": 5, \"balance\": 1041.08, \"active\": true}",
+      "repair_text": " {\"joined\": \"2025-06-13\", \"plan\": \"pro_monthly\", \"seats\": 5, \"balance\": 1041.08, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.18939208984375,
+      "beam_logp": -1.18939208984375,
+      "repair_logp": -1.18939208984375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.63,
+        "beam": 4.4,
+        "repair": 15.79
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined April 9, 2026; plan: Team Monthly; seats: seven; balance: $1,625.78; active: no",
+      "expected": {
+        "joined": "2026-04-09",
+        "plan": "team_monthly",
+        "seats": 7,
+        "balance": 1625.78,
+        "active": false
+      },
+      "T": 47,
+      "greedy_text": " {\"joined\": \"2026-04-09\", \"plan\": \"team_monthly\", \"seats\": seven, \"balance\": $1625.78, \"active\": false}",
+      "beam_text": " {\"joined\": \"2026-04-09\", \"plan\": \"team_monthly\", \"seats\": seven, \"balance\": $1625.78, \"active\": false}",
+      "repair_text": " {\"joined\": \"2026-04-09\", \"plan\": \"team_monthly\", \"seats\": seven, \"balance\": $1625.78, \"active\": false}",
+      "greedy": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "beam": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "repair": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "greedy_logp": -2.6953125,
+      "beam_logp": -2.6953125,
+      "repair_logp": -2.6953125,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.69,
+        "beam": 4.34,
+        "repair": 14.87
+      },
+      "fwd_rows": {
+        "greedy": 47,
+        "beam": 185,
+        "repair": 238
+      }
+    },
+    {
+      "record": "Joined January 28, 2024; plan: Pro Monthly; seats: ten; balance: $2,112.70; active: yes",
+      "expected": {
+        "joined": "2024-01-28",
+        "plan": "pro_monthly",
+        "seats": 10,
+        "balance": 2112.7,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2024-01-28\", \"plan\": \"pro_monthly\", \"seats\": 10, \"balance\": 2112.70, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-01-28\", \"plan\": \"pro_monthly\", \"seats\": ten, \"balance\": $2,112.70, \"active\": true}\n",
+      "repair_text": " {\"joined\": \"2024-01-28\", \"plan\": \"pro_monthly\", \"seats\": 10, \"balance\": 2112.70, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": false,
+        "schema": false,
+        "exact": false,
+        "fields": 0
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -2.65936279296875,
+      "beam_logp": -2.205474853515625,
+      "repair_logp": -2.65936279296875,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.7,
+        "beam": 4.79,
+        "repair": 15.89
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    },
+    {
+      "record": "Joined July 17, 2024; plan: Team Monthly; seats: four; balance: $5,904.39; active: yes",
+      "expected": {
+        "joined": "2024-07-17",
+        "plan": "team_monthly",
+        "seats": 4,
+        "balance": 5904.39,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2024-07-17\", \"plan\": \"team_monthly\", \"seats\": 4, \"balance\": 5904.39, \"active\": true}",
+      "beam_text": " {\"joined\": \"2024-07-17\", \"plan\": \"team_monthly\", \"seats\": 4, \"balance\": 5904.39, \"active\": true}",
+      "repair_text": " {\"joined\": \"2024-07-17\", \"plan\": \"team_monthly\", \"seats\": 4, \"balance\": 5904.39, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.46429443359375,
+      "beam_logp": -1.46429443359375,
+      "repair_logp": -1.46429443359375,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.82,
+        "beam": 4.31,
+        "repair": 15.67
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined March 15, 2025; plan: Basic Yearly; seats: two; balance: $3,748.55; active: yes",
+      "expected": {
+        "joined": "2025-03-15",
+        "plan": "basic_yearly",
+        "seats": 2,
+        "balance": 3748.55,
+        "active": true
+      },
+      "T": 48,
+      "greedy_text": " {\"joined\": \"2025-01-15\", \"plan\": \"basic_yearly\", \"seats\": 2, \"balance\": 3748.55, \"active\": true}",
+      "beam_text": " {\"joined\": \"2025-03-15\", \"plan\": \"basic_yearly\", \"seats\": 2, \"balance\": 3748.55, \"active\": true}",
+      "repair_text": " {\"joined\": \"2025-03-15\", \"plan\": \"basic_yearly\", \"seats\": 2, \"balance\": 3748.55, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": false,
+        "fields": 4
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -3.05145263671875,
+      "beam_logp": -2.38348388671875,
+      "repair_logp": -2.38348388671875,
+      "flips": [
+        {
+          "pos": 10,
+          "from": "1",
+          "to": "3",
+          "dlogp_suffix": 0.66796875
+        }
+      ],
+      "sec": {
+        "greedy_incl_prompt": 2.8,
+        "beam": 4.42,
+        "repair": 15.97
+      },
+      "fwd_rows": {
+        "greedy": 48,
+        "beam": 189,
+        "repair": 243
+      }
+    },
+    {
+      "record": "Joined July 12, 2026; plan: Team Monthly; seats: twelve; balance: $5,962.48; active: yes",
+      "expected": {
+        "joined": "2026-07-12",
+        "plan": "team_monthly",
+        "seats": 12,
+        "balance": 5962.48,
+        "active": true
+      },
+      "T": 49,
+      "greedy_text": " {\"joined\": \"2026-07-12\", \"plan\": \"team_monthly\", \"seats\": 12, \"balance\": 5962.48, \"active\": true}",
+      "beam_text": " {\"joined\": \"2026-07-12\", \"plan\": \"team_monthly\", \"seats\": 12, \"balance\": 5962.48, \"active\": true}",
+      "repair_text": " {\"joined\": \"2026-07-12\", \"plan\": \"team_monthly\", \"seats\": 12, \"balance\": 5962.48, \"active\": true}",
+      "greedy": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "beam": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "repair": {
+        "parse": true,
+        "schema": true,
+        "exact": true,
+        "fields": 5
+      },
+      "greedy_logp": -1.369537353515625,
+      "beam_logp": -1.369537353515625,
+      "repair_logp": -1.369537353515625,
+      "flips": [],
+      "sec": {
+        "greedy_incl_prompt": 2.96,
+        "beam": 4.56,
+        "repair": 16.2
+      },
+      "fwd_rows": {
+        "greedy": 49,
+        "beam": 193,
+        "repair": 248
+      }
+    }
+  ]
+}
